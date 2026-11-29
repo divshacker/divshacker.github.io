@@ -22,6 +22,7 @@
 <body>
   <div class="page">
     <header class="site-header">
+      <span class="header-spacer" aria-hidden="true"></span>
       <nav class="site-nav" aria-label="Main navigation">
         <a href="../" data-label="Home"><span>Home</span></a>
         <a href="../research/" data-label="Research"><span>Research</span></a>
@@ -36,171 +37,123 @@
     </header>
 
     <main id="main">
-      <section class="page-header page-grid">
-        <div>
-          <h1>Curriculum Vitae</h1>
-          <p class="subtitle">Divyanshu Singh · <a href="mailto:divyanshusingh239@gmail.com">divyanshusingh239@gmail.com</a></p>
-        </div>
-        <aside class="sidebar">
-          <span class="small-rule" aria-hidden="true"></span>
-          <h2 class="aside-heading">Download</h2>
-          <ul>
-            <li>
-              <a href="../assets/Divyanshu_Singh_CV.pdf">
-                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm4 18H6V4h7v5h5v11z"/></svg>
-                <span>Full CV (PDF)</span>
-              </a>
-            </li>
-          </ul>
-        </aside>
+      <section class="page-header">
+        <h1>Curriculum Vitae</h1>
+        <span class="small-rule" aria-hidden="true"></span>
+        <p class="subtitle">Divyanshu Singh · <a href="mailto:divyanshusingh239@gmail.com">divyanshusingh239@gmail.com</a></p>
+        <ul class="profile-links" aria-label="Download CV">
+          <li>
+            <a href="../assets/Divyanshu_Singh_CV.pdf">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm4 18H6V4h7v5h5v11z"/></svg>
+              <span>Download Full CV (PDF)</span>
+            </a>
+          </li>
+        </ul>
       </section>
 
-      <section class="content-section narrow" aria-labelledby="cv-education">
+      <section class="content-section" aria-labelledby="cv-education">
         <h2 id="cv-education">Education</h2>
         <ul class="rows">
           <li>
-            <span class="when">2023–2025</span>
-            <div>
-              <span class="what">M.Sc. in Physics</span>
-              <span class="where">Dayalbagh Educational Institute (Deemed to be University), Agra</span>
-              <ul class="notes">
-                <li>CGPA: 7.672 / 10.0 (First Division; 10.0 / 10.0 in Pre-Dissertation &amp; Dissertation).</li>
-                <li>Thesis: <em>Fault-Tolerant Implementation of the Deutsch-Jozsa Algorithm</em>.</li>
-                <li>Advisor: Dr. Shiroman Prakash.</li>
-              </ul>
-            </div>
+            <span class="what">M.Sc. in Physics</span>
+            <span class="where">Dayalbagh Educational Institute (Deemed to be University), Agra · 2023–2025</span>
+            <ul class="notes">
+              <li>CGPA: 7.672 / 10.0 (First Division; 10.0 / 10.0 in Pre-Dissertation &amp; Dissertation)</li>
+              <li>Thesis: <em>Fault-Tolerant Implementation of the Deutsch-Jozsa Algorithm</em> (Advisor: Dr. Shiroman Prakash)</li>
+            </ul>
           </li>
           <li>
-            <span class="when">2019–2022</span>
-            <div>
-              <span class="what">B.Sc. (Honours) in Physics, Minor in Mathematics</span>
-              <span class="where">Gautam Buddha University, Greater Noida</span>
-              <ul class="notes">
-                <li>CGPA: 8.11 / 10.0 (First Division with Distinction, 148 credits).</li>
-              </ul>
-            </div>
+            <span class="what">B.Sc. (Honours) in Physics, Minor in Mathematics</span>
+            <span class="where">Gautam Buddha University, Greater Noida · 2019–2022</span>
+            <ul class="notes">
+              <li>CGPA: 8.11 / 10.0 (First Division with Distinction, 148 credits)</li>
+            </ul>
           </li>
         </ul>
       </section>
 
-      <section class="content-section narrow" aria-labelledby="cv-positions">
+      <section class="content-section" aria-labelledby="cv-positions">
         <h2 id="cv-positions">Research Appointments</h2>
         <ul class="rows">
           <li>
-            <span class="when">2023–2024</span>
-            <div>
-              <span class="what">Master’s Thesis Researcher</span>
-              <span class="where">Dayalbagh Educational Institute, Agra</span>
-              <ul class="notes">
-                <li>Advised by Dr. Shiroman Prakash (supported by MeitY QCAL &amp; DST-SERB Grant CRG/2021/009137).</li>
-                <li>Designed transversal <code>[[4, 2, 2]]</code> Deutsch-Jozsa circuits with zero ancilla qubits and compiled verbatim native gates on IonQ Aria-1 via AWS Braket, achieving an 88.7 &plusmn; 4.6% average reduction in statistical distance.</li>
-              </ul>
-            </div>
+            <span class="what">Master’s Thesis Researcher</span>
+            <span class="where">Dayalbagh Educational Institute, Agra · 2023–2024</span>
+            <ul class="notes">
+              <li>Advised by Dr. Shiroman Prakash (supported by MeitY QCAL &amp; DST-SERB Grant CRG/2021/009137)</li>
+              <li>Designed transversal <code>[[4, 2, 2]]</code> Deutsch-Jozsa circuits with zero ancilla qubits and compiled verbatim native gates on IonQ Aria-1 via AWS Braket, achieving an 88.7 &plusmn; 4.6% average reduction in statistical distance</li>
+            </ul>
           </li>
           <li>
-            <span class="when">Aug–Sep 2024</span>
-            <div>
-              <span class="what">DST-SERB Research Student</span>
-              <span class="where">Dayalbagh Educational Institute, Agra</span>
-              <ul class="notes">
-                <li>Magic state distillation protocols for qudits and cross-platform stabilizer circuit benchmarking across IonQ, Rigetti, IQM, and IBM Quantum hardware.</li>
-              </ul>
-            </div>
+            <span class="what">DST-SERB Research Student</span>
+            <span class="where">Dayalbagh Educational Institute, Agra · Aug–Sep 2024</span>
+            <ul class="notes">
+              <li>Magic state distillation protocols for qudits and cross-platform stabilizer circuit benchmarking across IonQ, Rigetti, IQM, and IBM Quantum hardware</li>
+            </ul>
           </li>
           <li>
-            <span class="when">May–Jun 2024</span>
-            <div>
-              <span class="what">Summer Research Student</span>
-              <span class="where">The Institute of Mathematical Sciences (IMSc), Chennai</span>
-              <ul class="notes">
-                <li>Advised by Dr. Padmanath M (Theoretical Physics).</li>
-                <li>Hybrid quantum-classical and variational optimization routines for matrix computations in Two-Hadron lattice QCD simulations.</li>
-              </ul>
-            </div>
+            <span class="what">Summer Research Student</span>
+            <span class="where">The Institute of Mathematical Sciences (IMSc), Chennai · May–Jun 2024</span>
+            <ul class="notes">
+              <li>Advised by Dr. Padmanath M (Theoretical Physics)</li>
+              <li>Hybrid quantum-classical and variational optimization routines for matrix computations in Two-Hadron lattice QCD simulations</li>
+            </ul>
           </li>
           <li>
-            <span class="when">2020, 2022</span>
-            <div>
-              <span class="what">Undergraduate Research Intern &amp; Collaborator</span>
-              <span class="where">Indian Institute of Information Technology (IIIT) Guwahati</span>
-              <ul class="notes">
-                <li>Advised by Dr. Babita Jajodia.</li>
-                <li>Evaluated ripple-carry and QFT adders across eight IBM Quantum superconducting processors, resulting in two Springer proceedings papers.</li>
-              </ul>
-            </div>
+            <span class="what">Undergraduate Research Intern &amp; Collaborator</span>
+            <span class="where">Indian Institute of Information Technology (IIIT) Guwahati · 2020, 2022</span>
+            <ul class="notes">
+              <li>Advised by Dr. Babita Jajodia</li>
+              <li>Evaluated ripple-carry and QFT adders across eight IBM Quantum superconducting processors, resulting in two Springer proceedings papers</li>
+            </ul>
           </li>
         </ul>
       </section>
 
-      <section class="content-section narrow" aria-labelledby="cv-honors">
+      <section class="content-section" aria-labelledby="cv-honors">
         <h2 id="cv-honors">Honours &amp; Certifications</h2>
         <ul class="rows">
           <li>
-            <span class="when">2024</span>
-            <div>
-              <span class="what"><a href="https://www.credly.com/go/0NGXItU2">Qiskit Advocate Mentorship Program (QAMP) — Advanced Mentee</a></span>
-              <span class="where">IBM Quantum</span>
-            </div>
+            <span class="what"><a href="https://www.credly.com/go/0NGXItU2">Qiskit Advocate Mentorship Program (QAMP) — Advanced Mentee</a></span>
+            <span class="where">IBM Quantum · 2024</span>
           </li>
           <li>
-            <span class="when">2022–present</span>
-            <div>
-              <span class="what"><a href="https://www.credly.com/go/8yd7Pxqt">IBM Qiskit Advocate</a></span>
-              <span class="where">IBM Quantum · Selected among &lt;200 advocates globally</span>
-            </div>
+            <span class="what"><a href="https://www.credly.com/go/8yd7Pxqt">IBM Qiskit Advocate</a></span>
+            <span class="where">IBM Quantum · Selected among &lt;200 advocates globally · 2022–present</span>
           </li>
           <li>
-            <span class="when">2022</span>
-            <div>
-              <span class="what"><a href="https://www.credly.com/go/UhBYEpn9">IBM Certified Associate Developer — Quantum Computation using Qiskit</a></span>
-              <span class="where">IBM Quantum</span>
-            </div>
+            <span class="what"><a href="https://www.credly.com/go/UhBYEpn9">IBM Certified Associate Developer — Quantum Computation using Qiskit</a></span>
+            <span class="where">IBM Quantum · 2022</span>
           </li>
           <li>
-            <span class="when">2021</span>
-            <div>
-              <span class="what">Community Choice Award (Top 20 Finalist)</span>
-              <span class="where">Qiskit Hackathon Europe: Research Study Groups, IBM Quantum</span>
-            </div>
+            <span class="what">Community Choice Award (Top 20 Finalist)</span>
+            <span class="where">Qiskit Hackathon Europe: Research Study Groups, IBM Quantum · 2021</span>
           </li>
           <li>
-            <span class="when">2020–2021</span>
-            <div>
-              <span class="what"><a href="https://www.credly.com/go/jypMGJUI">IBM Quantum Challenge Advanced Badges</a> &amp; Certificate of Quantum Excellence</span>
-              <span class="where">IBM Quantum &amp; Qiskit Global Summer School (2020, 2021)</span>
-            </div>
+            <span class="what"><a href="https://www.credly.com/go/jypMGJUI">IBM Quantum Challenge Advanced Badges</a> &amp; Certificate of Quantum Excellence</span>
+            <span class="where">IBM Quantum &amp; Qiskit Global Summer School · 2020–2021</span>
           </li>
         </ul>
       </section>
 
-      <section class="content-section narrow" aria-labelledby="cv-service">
+      <section class="content-section" aria-labelledby="cv-service">
         <h2 id="cv-service">Mentorship &amp; Service</h2>
         <ul class="rows">
           <li>
-            <span class="when">2023</span>
-            <div>
-              <span class="what"><a href="https://www.iquise.mit.edu/iQuHACK/2023-01-27">Hackathon Mentor</a></span>
-              <span class="where">MIT iQuHACK 2023 (MIT Interdisciplinary Quantum Hackathon)</span>
-            </div>
+            <span class="what"><a href="https://www.iquise.mit.edu/iQuHACK/2023-01-27">Hackathon Mentor</a></span>
+            <span class="where">MIT iQuHACK 2023 (MIT Interdisciplinary Quantum Hackathon) · 2023</span>
           </li>
           <li>
-            <span class="when">2021–2023</span>
-            <div>
-              <span class="what">Community &amp; Summer School Mentor</span>
-              <span class="where">Qiskit Global Summer School, IBM Quantum Challenge Africa (2022), and Eigensolvers Quantum School (NIT Calicut, 2021)</span>
-            </div>
+            <span class="what">Community &amp; Summer School Mentor</span>
+            <span class="where">Qiskit Global Summer School, IBM Quantum Challenge Africa (2022), and Eigensolvers Quantum School (NIT Calicut, 2021) · 2021–2023</span>
           </li>
           <li>
-            <span class="when">2019–2021</span>
-            <div>
-              <span class="what">Undergraduate Class Representative &amp; NSS Volunteer</span>
-              <span class="where">Gautam Buddha University · Two years of National Service Scheme service</span>
-            </div>
+            <span class="what">Undergraduate Class Representative &amp; NSS Volunteer</span>
+            <span class="where">Gautam Buddha University · Two years of National Service Scheme service · 2019–2021</span>
           </li>
         </ul>
       </section>
 
-      <section class="content-section narrow" aria-labelledby="cv-software">
+      <section class="content-section" aria-labelledby="cv-software">
         <h2 id="cv-software">Software &amp; Open Source</h2>
         <ul class="code-links">
           <li>
@@ -230,14 +183,13 @@
         </ul>
       </section>
 
-      <section class="content-section narrow" aria-labelledby="cv-pubs">
+      <section class="content-section" aria-labelledby="cv-pubs">
         <h2 id="cv-pubs">Publications &amp; Presentations</h2>
         <p>See the <a href="../research/">full list of publications, preprints, and talks</a>, or download the <a href="../assets/Divyanshu_Singh_CV.pdf">complete PDF curriculum vitae</a>.</p>
       </section>
     </main>
 
     <footer class="site-footer">
-      <span>&copy; 2026 Divyanshu Singh</span>
       <nav class="footer-links" aria-label="Footer links">
         <a href="mailto:divyanshusingh239@gmail.com">Email</a>
         <a href="https://scholar.google.com/citations?user=i9vPlocAAAAJ">Google Scholar</a>
@@ -245,6 +197,7 @@
         <a href="https://www.linkedin.com/in/divs">LinkedIn</a>
         <a href="../assets/Divyanshu_Singh_CV.pdf">CV (PDF)</a>
       </nav>
+      <span>&copy; 2026 Divyanshu Singh</span>
     </footer>
   </div>
   <script src="../js/theme.js"></script>

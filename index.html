@@ -22,6 +22,7 @@
 <body>
   <div class="page">
     <header class="site-header">
+      <span class="header-spacer" aria-hidden="true"></span>
       <nav class="site-nav" aria-label="Main navigation">
         <a href="./" data-label="Home" aria-current="page"><span>Home</span></a>
         <a href="./research/" data-label="Research"><span>Research</span></a>
@@ -36,21 +37,18 @@
     </header>
 
     <main id="main">
-      <section class="intro page-grid" aria-labelledby="name">
+      <section class="intro" aria-labelledby="name">
         <div class="biography">
           <h1 id="name">Divyanshu Singh</h1>
+          <span class="small-rule" aria-hidden="true"></span>
           <p class="lead">
             I am a physics researcher working on quantum error correction, fault-tolerant quantum algorithms, and hardware-aware compilation.
           </p>
           <p>
             I completed my M.Sc. in Physics at <a href="https://www.dei.ac.in/">Dayalbagh Educational Institute</a>, where my master’s thesis with <a href="https://www.dei.ac.in/dei/science/index.php/physics-faculty/90-physicsfaculty/153-dr-shiroman-prakash">Dr. Shiroman Prakash</a> focused on transversal logical circuits and verbatim native-gate compilation for the <code>[[4, 2, 2]]</code> code on trapped-ion hardware. Previously, I was a Summer Research Student at <a href="https://www.imsc.res.in/">IMSc Chennai</a> with Dr. Padmanath M and an undergraduate researcher at <a href="https://www.iiitg.ac.in/">IIIT Guwahati</a> after completing my B.Sc. (Hons.) in Physics at Gautam Buddha University.
           </p>
-        </div>
 
-        <aside class="sidebar" aria-label="Links and profiles">
-          <span class="small-rule" aria-hidden="true"></span>
-          <h2 class="aside-heading">Elsewhere</h2>
-          <ul>
+          <ul class="profile-links" aria-label="Links and profiles">
             <li>
               <a href="mailto:divyanshusingh239@gmail.com">
                 <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4.2-8 5-8-5V6l8 5 8-5v2.2z"/></svg>
@@ -88,71 +86,46 @@
               </a>
             </li>
           </ul>
-        </aside>
+        </div>
       </section>
 
-      <section class="content-section page-grid" aria-labelledby="research-focus">
-        <div>
-          <div class="section-heading">
-            <h2 id="research-focus">Area of Research</h2>
-            <a class="index-link" href="./research/">Papers &amp; talks ›</a>
-          </div>
-          <ul class="topic-list">
-            <li>Quantum error correction and fault-tolerant quantum computation</li>
-            <li>Stabilizer, surface, quantum LDPC, and higher-dimensional (qudit) codes</li>
-            <li>Transversal logical gate synthesis, magic state distillation, and low-overhead fault tolerance</li>
-            <li>Verbatim native-gate compilation and experimental benchmarking across trapped-ion and superconducting hardware</li>
-          </ul>
-        </div>
-        <aside class="sidebar">
-          <h2 class="aside-heading">Curriculum Vitae</h2>
-          <p>View my structured <a href="./cv/">academic CV</a> or download the <a href="./assets/Divyanshu_Singh_CV.pdf">PDF version</a>.</p>
-        </aside>
+      <section class="content-section" aria-labelledby="research-focus">
+        <h2 id="research-focus">Area of Research</h2>
+        <ul class="topic-list">
+          <li>Quantum error correction and fault-tolerant quantum computation</li>
+          <li>Stabilizer, surface, quantum LDPC, and higher-dimensional (qudit) codes</li>
+          <li>Transversal logical gate synthesis, magic state distillation, and low-overhead fault tolerance</li>
+          <li>Verbatim native-gate compilation and experimental benchmarking across trapped-ion and superconducting hardware</li>
+        </ul>
+        <p class="sub-note">
+          Explore <a href="./research/">publications &amp; talks</a>, view my <a href="./cv/">structured CV</a>, or download the <a href="./assets/Divyanshu_Singh_CV.pdf">PDF CV</a>.
+        </p>
       </section>
 
-      <section class="content-section page-grid" aria-labelledby="recent-news">
-        <div>
-          <h2 id="recent-news">Recent Highlights</h2>
-          <ul class="rows">
-            <li>
-              <span class="when">Sep 2025</span>
-              <div>
-                <span class="what">Poster presentation at TQC 2025</span>
-                <span class="where"><em>Fault-Tolerant Implementation of the Deutsch-Jozsa Algorithm</em></span>
-              </div>
-            </li>
-            <li>
-              <span class="when">Mar 2025</span>
-              <div>
-                <span class="what">Contributed oral talk at APS Global Physics Summit 2025</span>
-                <span class="where">American Physical Society March Meeting (Virtual)</span>
-              </div>
-            </li>
-            <li>
-              <span class="when">Dec 2024</span>
-              <div>
-                <span class="what">Preprint on quant-ph: <a href="https://arxiv.org/abs/2412.04791">arXiv:2412.04791</a></span>
-                <span class="where">D. Singh and S. Prakash, demonstrating <code>[[4, 2, 2]]</code> fault-tolerant circuits on IonQ Aria-1</span>
-              </div>
-            </li>
-            <li>
-              <span class="when">May–Jun 2024</span>
-              <div>
-                <span class="what">Summer Research Student at IMSc Chennai</span>
-                <span class="where">Hybrid variational optimization for Two-Hadron lattice QCD with Dr. Padmanath M</span>
-              </div>
-            </li>
-          </ul>
-        </div>
-        <aside class="sidebar">
-          <h2 class="aside-heading">Community</h2>
-          <p><a href="https://www.credly.com/go/8yd7Pxqt">IBM Qiskit Advocate</a> and open-source contributor to Qiskit educational curricula.</p>
-        </aside>
+      <section class="content-section" aria-labelledby="recent-news">
+        <h2 id="recent-news">Recent Highlights</h2>
+        <ul class="rows">
+          <li>
+            <span class="what">Poster presentation at TQC 2025</span>
+            <span class="where"><em>Fault-Tolerant Implementation of the Deutsch-Jozsa Algorithm</em> · Sep 2025</span>
+          </li>
+          <li>
+            <span class="what">Contributed oral talk at APS Global Physics Summit 2025</span>
+            <span class="where">American Physical Society March Meeting (Virtual) · Mar 2025</span>
+          </li>
+          <li>
+            <span class="what">Preprint on quant-ph: <a href="https://arxiv.org/abs/2412.04791">arXiv:2412.04791</a></span>
+            <span class="where">D. Singh and S. Prakash, demonstrating <code>[[4, 2, 2]]</code> fault-tolerant circuits on IonQ Aria-1 · Dec 2024</span>
+          </li>
+          <li>
+            <span class="what">Summer Research Student at IMSc Chennai</span>
+            <span class="where">Hybrid variational optimization for Two-Hadron lattice QCD with Dr. Padmanath M · May–Jun 2024</span>
+          </li>
+        </ul>
       </section>
     </main>
 
     <footer class="site-footer">
-      <span>&copy; 2026 Divyanshu Singh</span>
       <nav class="footer-links" aria-label="Footer links">
         <a href="mailto:divyanshusingh239@gmail.com">Email</a>
         <a href="https://scholar.google.com/citations?user=i9vPlocAAAAJ">Google Scholar</a>
@@ -160,6 +133,7 @@
         <a href="https://www.linkedin.com/in/divs">LinkedIn</a>
         <a href="./assets/Divyanshu_Singh_CV.pdf">CV (PDF)</a>
       </nav>
+      <span>&copy; 2026 Divyanshu Singh</span>
     </footer>
   </div>
   <script src="./js/theme.js"></script>
