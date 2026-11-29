@@ -1,194 +1,167 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Divyanshu Singh</title>
-    <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Divyanshu Singh</title>
+  <meta name="author" content="Divyanshu Singh">
+  <meta name="description" content="Divyanshu Singh — Quantum Error Correction and Fault-Tolerant Quantum Computing.">
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("theme");
+        if (saved === "dark" || (!saved && window.matchMedia("(prefers-color-scheme: dark)").matches)) {
+          document.documentElement.setAttribute("data-theme", "dark");
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="./css/style.css">
 </head>
 <body>
-    <div class="container">
-        <header>
-            <h1>Divyanshu Singh</h1>
-            <p class="subtitle">Quantum Error Correction • Fault Tolerant Quantum Computing • Qiskit Contributor</p>
-            <nav>
-                <a href="#about">About</a>
-                <a href="#education">Education</a>
-                <a href="#research">Research</a>
-                <a href="#publications">Publications</a>
-                <a href="#experience">Experience</a>
-                <a href="#awards">Awards</a>
-                <a href="#contact">Contact</a>
-            </nav>
-        </header>
+  <div class="page">
+    <header class="site-header">
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="./" data-label="Home" aria-current="page"><span>Home</span></a>
+        <a href="./research/" data-label="Research"><span>Research</span></a>
+        <a href="./projects/" data-label="Projects"><span>Projects</span></a>
+        <a href="./cv/" data-label="CV"><span>CV</span></a>
+      </nav>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle color theme" aria-pressed="false">
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+        <span id="theme-label">Dark</span>
+      </button>
+    </header>
 
-        <main>
-            <section id="about">
-                <h2>About</h2>
-                <div class="about-content">
-                    <div class="bio">
-                        <p>I am interested in quantum error correction and fault-tolerant implementations of universal quantum computation using both discrete and continuous variable quantum systems. My research focuses on developing practical approaches to quantum error correction and implementing fault-tolerant quantum algorithms on near-term quantum devices.</p>
-                        
-                        <p>Currently, I have completed my M.Sc. in Physics from Dayalbagh Educational Institute with a focus on fault-tolerant quantum computing. My work spans experimental evaluations on IBM Quantum hardware, quantum algorithm optimization, and contributions to the Qiskit quantum computing framework.</p>
-                    </div>
-                    
-                    <div class="interests">
-                        <h3>Research Interests</h3>
-                        <ul>
-                            <li>Quantum Error Correction</li>
-                            <li>Fault-Tolerant Quantum Computing</li>
-                            <li>Quantum Algorithm Implementation</li>
-                            <li>Magic State Distillation for Qudits</li>
-                            <li>Surface Code Stabilizers</li>
-                            <li>Trapped Ion Quantum Devices</li>
-                        </ul>
-                    </div>
-                </div>
-            </section>
+    <main id="main">
+      <section class="intro page-grid" aria-labelledby="name">
+        <div class="biography">
+          <h1 id="name">Divyanshu Singh</h1>
+          <p class="lead">
+            I am a physics researcher working on quantum error correction, fault-tolerant quantum algorithms, and hardware-aware compilation.
+          </p>
+          <p>
+            I completed my M.Sc. in Physics at <a href="https://www.dei.ac.in/">Dayalbagh Educational Institute</a>, where my master’s thesis with <a href="https://www.dei.ac.in/dei/science/index.php/physics-faculty/90-physicsfaculty/153-dr-shiroman-prakash">Dr. Shiroman Prakash</a> focused on transversal logical circuits and verbatim native-gate compilation for the <code>[[4, 2, 2]]</code> code on trapped-ion hardware. Previously, I was a Summer Research Student at <a href="https://www.imsc.res.in/">IMSc Chennai</a> with Dr. Padmanath M and an undergraduate researcher at <a href="https://www.iiitg.ac.in/">IIIT Guwahati</a> after completing my B.Sc. (Hons.) in Physics at Gautam Buddha University.
+          </p>
+        </div>
 
-            <section id="education">
-                <h2>Education</h2>
-                <div class="education-item">
-                    <h4>M.Sc. in Physics</h4>
-                    <p class="institution">Dayalbagh Educational Institute, Agra, India</p>
-                    <p class="duration">August 2023 – December 2024</p>
-                    <p class="details">CGPA: 7.672/10 (First Class)<br>
-                    Supervisor: Dr. Shiroman Prakash<br>
-                    <strong>Master Thesis:</strong> Fault-Tolerant Implementation of the Deutsch-Jozsa Algorithm<br>
-                    <strong>Relevant Courses:</strong> Advanced Quantum Mechanics, Quantum Computing, Mathematical Physics, Condensed Matter Physics, Statistical Mechanics</p>
-                </div>
-                
-                <div class="education-item">
-                    <h4>B.Sc. Honours in Physics</h4>
-                    <p class="institution">Gautam Buddha University, Greater Noida, India</p>
-                    <p class="duration">August 2019 – June 2022</p>
-                    <p class="details">CGPA: 8.11/10 (First Class with Distinction)<br>
-                    <strong>Relevant Courses:</strong> Quantum Mechanics, Classical Mechanics, Thermodynamics, Linear Algebra, Multivariable Calculus</p>
-                </div>
-            </section>
+        <aside class="sidebar" aria-label="Links and profiles">
+          <span class="small-rule" aria-hidden="true"></span>
+          <h2 class="aside-heading">Elsewhere</h2>
+          <ul>
+            <li>
+              <a href="mailto:divyanshusingh239@gmail.com">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4.2-8 5-8-5V6l8 5 8-5v2.2z"/></svg>
+                <span>Email</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://scholar.google.com/citations?user=i9vPlocAAAAJ">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5.242 13.769 0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z"/></svg>
+                <span>Google Scholar</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://arxiv.org/abs/2412.04791">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.84 0a1 1 0 0 0-.92.61c-.15.37-.04.63.29 1.11l6.92 8.36-1.02 1.11a1.04 1.04 0 0 0 0 1.42l1.23 1.31-5.44 6.44c-.28.3-.45.82-.3 1.2a1.03 1.03 0 0 0 .96.64.91.91 0 0 0 .69-.34l5.78-6.13 7.49 8.01a.85.85 0 0 0 .68.26.96.96 0 0 0 .88-.61c.16-.38-.02-.75-.31-1.14l-7.05-8.34 1.06-1.13a.96.96 0 0 0 .01-1.32L4.63.46S4.26.01 3.84 0z"/></svg>
+                <span>arXiv</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/divshacker">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.38c.6.11.82-.26.82-.58v-2.04c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.08-.74.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5 1 .1-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.64 1.66.24 2.88.12 3.18.77.84 1.23 1.91 1.23 3.22 0 4.61-2.81 5.63-5.48 5.92.42.36.81 1.1.81 2.22v3.29c0 .32.21.69.82.57A12 12 0 0 0 12 .3z"/></svg>
+                <span>GitHub</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://www.linkedin.com/in/divs">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3A2 2 0 0 1 21 5v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+                <span>LinkedIn</span>
+              </a>
+            </li>
+            <li>
+              <a href="./assets/Divyanshu_Singh_CV.pdf">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm4 18H6V4h7v5h5v11z"/></svg>
+                <span>CV (PDF)</span>
+              </a>
+            </li>
+          </ul>
+        </aside>
+      </section>
 
-            <section id="research">
-                <h2>Research</h2>
-                <div class="research-item">
-                    <h4>Fault-Tolerant Implementation of the Deutsch-Jozsa Algorithm</h4>
-                    <p class="research-meta"><strong>MS Thesis</strong> • December 2024 • Supervisor: Dr. Shiroman Prakash, DEI Agra</p>
-                    <p>Developed a fault-tolerant implementation of a quantum algorithm on trapped-ion quantum devices, addressing challenges in noise mitigation and computation reliability through advanced error-correction techniques. Incorporated the [[4, 2, 2]] quantum error-detecting code without ancillae and validated the approach using simulations, achieving a nearly 90% reduction in error rates across all tested scenarios.</p>
-                </div>
-                
-                <div class="research-item">
-                    <h4>Experimental Evaluation of QFT-Based and Conventional Adder Circuits</h4>
-                    <p class="research-meta"><strong>Research Project</strong> • January 2022 – April 2022 • Supervisor: Dr. Babita Jajodia, IIIT Guwahati</p>
-                    <p>Conducted experimental evaluation of QFT-based quantum adder circuits on IBM quantum hardware, achieving a 92% accuracy rate on specific devices. Implemented optimized noise resilience strategies, reducing error rates by approximately 12% compared to baseline tests. Contributed to enhancing the understanding of quantum adder circuits and demonstrating their scalability for broader quantum algorithmic frameworks.</p>
-                </div>
+      <section class="content-section page-grid" aria-labelledby="research-focus">
+        <div>
+          <div class="section-heading">
+            <h2 id="research-focus">Area of Research</h2>
+            <a class="index-link" href="./research/">Papers &amp; talks ›</a>
+          </div>
+          <ul class="topic-list">
+            <li>Quantum error correction and fault-tolerant quantum computation</li>
+            <li>Stabilizer, surface, quantum LDPC, and higher-dimensional (qudit) codes</li>
+            <li>Transversal logical gate synthesis, magic state distillation, and low-overhead fault tolerance</li>
+            <li>Verbatim native-gate compilation and experimental benchmarking across trapped-ion and superconducting hardware</li>
+          </ul>
+        </div>
+        <aside class="sidebar">
+          <h2 class="aside-heading">Curriculum Vitae</h2>
+          <p>View my structured <a href="./cv/">academic CV</a> or download the <a href="./assets/Divyanshu_Singh_CV.pdf">PDF version</a>.</p>
+        </aside>
+      </section>
 
-                <div class="research-item">
-                    <h4>Two-Hadron Problem Optimization</h4>
-                    <p class="research-meta"><strong>Summer Research</strong> • May 2024 – June 2024 • Institute of Mathematical Sciences, Chennai</p>
-                    <p>Optimized simulations for the Two-Hadron Problem using quantum-inspired methods, applying quantum algorithms to improve computational efficiency and accuracy. Designed quantum approaches to enhance simulation-based optimization, focusing on improved convergence rates and precision through the integration of quantum computing and classical optimization techniques.</p>
-                </div>
-            </section>
+      <section class="content-section page-grid" aria-labelledby="recent-news">
+        <div>
+          <h2 id="recent-news">Recent Highlights</h2>
+          <ul class="rows">
+            <li>
+              <span class="when">Sep 2025</span>
+              <div>
+                <span class="what">Poster presentation at TQC 2025</span>
+                <span class="where"><em>Fault-Tolerant Implementation of the Deutsch-Jozsa Algorithm</em></span>
+              </div>
+            </li>
+            <li>
+              <span class="when">Mar 2025</span>
+              <div>
+                <span class="what">Contributed oral talk at APS Global Physics Summit 2025</span>
+                <span class="where">American Physical Society March Meeting (Virtual)</span>
+              </div>
+            </li>
+            <li>
+              <span class="when">Dec 2024</span>
+              <div>
+                <span class="what">Preprint on quant-ph: <a href="https://arxiv.org/abs/2412.04791">arXiv:2412.04791</a></span>
+                <span class="where">D. Singh and S. Prakash, demonstrating <code>[[4, 2, 2]]</code> fault-tolerant circuits on IonQ Aria-1</span>
+              </div>
+            </li>
+            <li>
+              <span class="when">May–Jun 2024</span>
+              <div>
+                <span class="what">Summer Research Student at IMSc Chennai</span>
+                <span class="where">Hybrid variational optimization for Two-Hadron lattice QCD with Dr. Padmanath M</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+        <aside class="sidebar">
+          <h2 class="aside-heading">Community</h2>
+          <p><a href="https://www.credly.com/go/8yd7Pxqt">IBM Qiskit Advocate</a> and open-source contributor to Qiskit educational curricula.</p>
+        </aside>
+      </section>
+    </main>
 
-            <section id="publications">
-                <h2>Publications</h2>
-                <div class="publication-item">
-                    <h4>Fault-Tolerant Implementation of the Deutsch-Jozsa Algorithm</h4>
-                    <p><strong>D. Singh</strong> and S. Prakash. <em>arXiv preprint arXiv:2412.04791 [quant-ph]</em>, 2024.</p>
-                    <p class="pub-note">Selected for APS March Meeting 2025 (Talk presented virtually)</p>
-                </div>
-                
-                <div class="publication-item">
-                    <h4>Experimental Evaluation of QFT Adders on IBM QX Hardware</h4>
-                    <p><strong>D. Singh</strong>, S. Jakhodia, and B. Jajodia. <em>Lecture Notes in Electrical Engineering, vol. 875</em>, Springer, Singapore, pp. 419-435, 2022.</p>
-                </div>
-                
-                <div class="publication-item">
-                    <h4>Experimental Evaluation of Adder Circuits on IBM QX Hardware</h4>
-                    <p><strong>D. Singh</strong>, S. Jakhodia, and B. Jajodia. <em>Lecture Notes in Networks and Systems, vol. 336</em>, Springer, Singapore, pp. 333-347, 2022.</p>
-                </div>
-            </section>
-
-            <section id="experience">
-                <h2>Experience</h2>
-                <div class="experience-item">
-                    <h4>Research Student</h4>
-                    <p class="exp-details"><strong>Dayalbagh Educational Institute, Agra</strong> • August 2024 – September 2024</p>
-                    <p>DST-SERB Grant Funded • Gained comprehensive knowledge of Quantum Error-Correcting Codes and Fault Tolerance Schemes. Explored Magic State Distillation techniques for qudits. Implemented these techniques on platforms such as IonQ, Rigetti, IQM, and IBM Quantum.</p>
-                </div>
-                
-                <div class="experience-item">
-                    <h4>Summer Research Student</h4>
-                    <p class="exp-details"><strong>Institute of Mathematical Sciences, Chennai</strong> • May 2024 – June 2024</p>
-                    <p>Optimized simulations for the Two-Hadron Problem using quantum-inspired methods, applying quantum algorithms to improve computational efficiency and accuracy. Made significant contributions to solving complex challenges in quantum mechanics and computational physics.</p>
-                </div>
-                
-                <div class="experience-item">
-                    <h4>Research Intern</h4>
-                    <p class="exp-details"><strong>Indian Institute of Information Technology, Guwahati</strong> • December 2020</p>
-                    <p>Conducted experimental evaluation of quantum adders on IBM quantum hardware using Qiskit. Analyzed accuracy rates across devices such as YorkTown, Athens, and Melbourne. Evaluated Quantum Fourier Transform (QFT) adders on eight IBM devices, with IBM Athens and Lima showing superior accuracy.</p>
-                </div>
-            </section>
-
-            <section id="awards">
-                <h2>Awards & Recognition</h2>
-                <div class="award-item">
-                    <h4>Qiskit Advocate & IBM Certified Associate Developer (2022)</h4>
-                    <p>Recognized by IBM for leadership and expertise in quantum computing through contributions to Qiskit and active community engagement.</p>
-                </div>
-                
-                <div class="award-item">
-                    <h4>Mentor at IQuHACK & Qiskit Global Summer School (2023)</h4>
-                    <p>Mentored participants in MIT's Quantum Computing Hackathon and IBM's Qiskit Global Summer School 2022.</p>
-                </div>
-                
-                <div class="award-item">
-                    <h4>Qiskit Hackathon Europe Winner (2021)</h4>
-                    <p>Won Community Choice Award for top project in Qiskit Hackathon Europe.</p>
-                </div>
-                
-                <div class="award-item">
-                    <h4>IBM Quantum Challenge Winner (2021)</h4>
-                    <p>Successfully completed IBM Quantum Challenge with outstanding performance.</p>
-                </div>
-            </section>
-
-            <section id="talks">
-                <h2>Talks & Presentations</h2>
-                <div class="talk-item">
-                    <h4>"Fault-Tolerant Implementation of the Deutsch-Jozsa Algorithm"</h4>
-                    <p><strong>APS March Meeting 2025</strong> • March 16-21, 2025 • Talk presented virtually</p>
-                </div>
-                
-                <div class="talk-item">
-                    <h4>"Fault-Tolerant Implementation of the Deutsch-Jozsa Algorithm"</h4>
-                    <p><strong>20th Annual Conference on Theory of Quantum Computation, Communication and Cryptography (TQC 2025)</strong> • September 15-19, 2025 • Poster Presentation</p>
-                </div>
-            </section>
-
-            <section id="contact">
-                <h2>Contact</h2>
-                <div class="contact-info">
-                    <p><strong>Email:</strong> <a href="mailto:divyanshusingh239@gmail.com">divyanshusingh239@gmail.com</a></p>
-                    <p><strong>GitHub:</strong> <a href="https://github.com/divshacker" target="_blank">@divshacker</a></p>
-                    <p><strong>Twitter:</strong> <a href="https://twitter.com/divshacker" target="_blank">@divshacker</a></p>
-                    <p><strong>Location:</strong> India</p>
-                </div>
-                
-                <div class="skills-section">
-                    <h3>Technical Skills</h3>
-                    <p><strong>Programming:</strong> Python (numpy, scipy, matplotlib), C++, Bash, HTML/CSS</p>
-                    <p><strong>Tools:</strong> Qiskit, Qbraid, QASM 3, MATLAB, Scilab, Docker, Git & GitHub</p>
-                    <p><strong>Platforms:</strong> AWS Braket, Azure Q#, IBM Quantum, IonQ, Rigetti</p>
-                    <p><strong>Other:</strong> LaTeX, Jupyter Notebook</p>
-                    <p><strong>Languages:</strong> English, Hindi</p>
-                </div>
-            </section>
-        </main>
-
-        <footer>
-            <p>&copy; 2025 Divyanshu Singh. All rights reserved.</p>
-            <p>Built with HTML, CSS, and hosted on GitHub Pages.</p>
-        </footer>
-    </div>
+    <footer class="site-footer">
+      <span>&copy; 2026 Divyanshu Singh</span>
+      <nav class="footer-links" aria-label="Footer links">
+        <a href="mailto:divyanshusingh239@gmail.com">Email</a>
+        <a href="https://scholar.google.com/citations?user=i9vPlocAAAAJ">Google Scholar</a>
+        <a href="https://github.com/divshacker">GitHub</a>
+        <a href="https://www.linkedin.com/in/divs">LinkedIn</a>
+        <a href="./assets/Divyanshu_Singh_CV.pdf">CV (PDF)</a>
+      </nav>
+    </footer>
+  </div>
+  <script src="./js/theme.js"></script>
 </body>
 </html>
