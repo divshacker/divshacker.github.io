@@ -1,6 +1,7 @@
 /*
- * Academic portfolio stylesheet — Centered Classical Monograph Layout
+ * Academic portfolio stylesheet
  * Typography & botanical palette from sahasatvik.github.io (Sorts Mill Goudy + Source Code Pro)
+ * Section clarity & structured rows inspired by robinkothari.com & dua-arpit.github.io/cv/
  * Includes light & dark theme variables with instant toggle support.
  */
 
@@ -85,8 +86,10 @@
   --mono: "Source Code Pro", ui-monospace, SFMono-Regular, Menlo, monospace;
 
   --body-size: 19px;
-  --body-line-height: 1.62;
-  --column-width: 700px;
+  --body-line-height: 1.6;
+  --text-width: 650px;
+  --sidebar-width: 195px;
+  --column-gap: 64px;
   --transition: 140ms ease;
 }
 
@@ -107,7 +110,7 @@ html[data-theme="dark"] {
 }
 
 /* ==========================================================================
-   3. Base & Centered Typography
+   3. Base & Typography
    ========================================================================== */
 *, *::before, *::after {
   box-sizing: border-box;
@@ -127,7 +130,6 @@ body {
   font-variant-numeric: oldstyle-nums;
   font-size: var(--body-size);
   line-height: var(--body-line-height);
-  text-align: center;
   -webkit-font-smoothing: antialiased;
   transition: background-color var(--transition), color var(--transition);
 }
@@ -160,17 +162,16 @@ button:focus-visible {
 h1, h2, h3 {
   font-family: var(--serif);
   font-weight: 400;
-  line-height: 1.24;
+  line-height: 1.22;
   text-wrap: balance;
-  text-align: center;
   margin: 0;
 }
 
 h1 {
-  font-size: clamp(36px, 4.4vw, 52px);
+  font-size: clamp(36px, 4.3vw, 52px);
   font-style: italic;
   letter-spacing: -0.015em;
-  margin-bottom: 14px;
+  margin-bottom: 18px;
 }
 
 h2 {
@@ -181,14 +182,13 @@ h2 {
 }
 
 h3 {
-  font-size: 20.5px;
+  font-size: 20px;
   font-style: normal;
   margin-bottom: 5px;
 }
 
 p {
-  margin: 0 auto 16px;
-  max-width: 640px;
+  margin: 0 0 16px;
 }
 
 p:last-child {
@@ -202,55 +202,66 @@ code {
 }
 
 /* ==========================================================================
-   4. Centered Page Shell
+   4. Page Shell & Grid (sahasatvik.github.io measure)
    ========================================================================== */
 .page {
   display: flex;
   flex-direction: column;
   min-height: 100vh;
   min-height: 100svh;
-  width: min(var(--column-width), calc(100% - 40px));
-  margin: 0 auto;
-  padding: 36px 0 32px;
+  width: calc(100% - 64px);
+  max-width: calc(var(--text-width) + var(--column-gap) + var(--sidebar-width));
+  margin-left: clamp(32px, 11.5vw, 195px);
+  margin-right: auto;
+  padding: 40px 0 30px;
 }
 
 main {
   flex: 1 0 auto;
-  width: 100%;
+  min-width: 0;
   padding-bottom: 24px;
 }
 
+.page-grid {
+  display: grid;
+  grid-template-columns: minmax(0, var(--text-width)) var(--sidebar-width);
+  column-gap: var(--column-gap);
+  align-items: start;
+}
+
+.narrow {
+  max-width: var(--text-width);
+}
+
 /* ==========================================================================
-   5. Symmetric Centered Header, Navigation & Dark Mode Toggle
+   5. Header, Navigation & Dark Mode Toggle
    ========================================================================== */
 .site-header {
-  display: grid;
-  grid-template-columns: 1fr auto 1fr;
+  display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  gap: 10px 16px;
+  justify-content: space-between;
+  gap: 10px 20px;
   border-bottom: 1px solid var(--rule);
   padding-bottom: 14px;
 }
 
-.header-spacer {
-  min-width: 1px;
-}
-
 .site-nav {
+  --nav-pad: 10px;
   display: flex;
   flex-wrap: wrap;
-  justify-content: center;
-  gap: 4px 14px;
+  gap: 4px 12px;
   align-items: baseline;
   font-size: 18px;
+  margin-left: calc(-1 * var(--nav-pad));
 }
 
 .site-nav a {
   display: inline-grid;
-  justify-items: center;
+  justify-items: start;
   color: var(--muted);
   text-decoration: none;
-  padding: 4px 8px;
+  padding: 4px var(--nav-pad);
 }
 
 .site-nav a > span,
@@ -278,7 +289,6 @@ main {
 }
 
 .theme-toggle {
-  justify-self: end;
   appearance: none;
   background: transparent;
   border: 1px solid var(--rule);
@@ -320,53 +330,24 @@ html[data-theme="dark"] .icon-moon {
 }
 
 /* ==========================================================================
-   6. Intro, Profile Bar & Content Sections
+   6. Intro, Sidebar & Sections
    ========================================================================== */
 .intro {
-  padding: 48px 0 36px;
+  padding: 56px 0 38px;
+}
+
+.intro .sidebar {
+  padding-top: 62px;
 }
 
 .biography > p.lead {
   font-size: 21.5px;
   line-height: 1.52;
-  margin-bottom: 16px;
-}
-
-.small-rule {
-  display: block;
-  width: 44px;
-  height: 2px;
-  background: var(--ochre);
-  margin: 18px auto 18px;
-}
-
-.profile-links {
-  list-style: none;
-  margin: 22px auto 0;
-  padding: 0;
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 10px 22px;
-  font-size: 16.5px;
-}
-
-.profile-links a {
-  display: inline-flex;
-  align-items: center;
-  gap: 7px;
-}
-
-.icon {
-  width: 14px;
-  height: 14px;
-  fill: currentColor;
-  flex: none;
-  opacity: 0.85;
+  margin-bottom: 18px;
 }
 
 .page-header {
-  padding: 44px 0 30px;
+  padding: 52px 0 32px;
 }
 
 .page-header h1 {
@@ -377,7 +358,7 @@ html[data-theme="dark"] .icon-moon {
 .page-header .subtitle {
   color: var(--muted);
   font-size: 18px;
-  margin: 0 auto;
+  margin: 0;
 }
 
 .content-section {
@@ -385,40 +366,77 @@ html[data-theme="dark"] .icon-moon {
   border-top: 1px solid var(--rule);
 }
 
-.sub-note {
-  margin-top: 16px;
-  font-size: 16.5px;
-  color: var(--muted);
+.small-rule {
+  display: block;
+  width: 38px;
+  height: 2px;
+  background: var(--ochre);
+  margin: 0 0 16px;
 }
 
-/* Centered research interest list */
-.topic-list {
+.aside-heading {
+  font-size: 15px;
+  font-style: normal;
+  letter-spacing: 0.075em;
+  font-variant-caps: small-caps;
+  color: var(--muted);
+  margin: 0 0 12px;
+}
+
+.sidebar {
+  color: var(--muted);
+  font-size: 16.5px;
+  line-height: 1.5;
+}
+
+.sidebar ul {
   list-style: none;
-  margin: 0 auto;
+  margin: 0;
   padding: 0;
-  max-width: 620px;
+}
+
+.sidebar li {
+  margin: 0 0 8px;
+}
+
+.sidebar a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.icon {
+  width: 14px;
+  height: 14px;
+  fill: currentColor;
+  flex: none;
+  opacity: 0.85;
+}
+
+/* Bullet lists (formal academic topics) */
+.topic-list {
+  margin: 0;
+  padding-left: 1.25rem;
 }
 
 .topic-list li {
-  margin-bottom: 8px;
-}
-
-.topic-list li:last-child {
-  margin-bottom: 0;
+  margin-bottom: 6px;
 }
 
 /* ==========================================================================
-   7. Centered Structured Rows, Papers, Projects & CV
+   7. Structured Rows, News, Papers & CV (dua-arpit + robinkothari)
    ========================================================================== */
 .rows {
   list-style: none;
-  margin: 0 auto;
+  margin: 0;
   padding: 0;
-  max-width: 640px;
 }
 
 .rows > li {
-  padding: 14px 0;
+  display: grid;
+  grid-template-columns: 142px minmax(0, 1fr);
+  gap: 22px;
+  padding: 12px 0;
   border-bottom: 1px solid var(--rule-soft);
 }
 
@@ -431,9 +449,16 @@ html[data-theme="dark"] .icon-moon {
   padding-bottom: 0;
 }
 
+.when {
+  color: var(--muted);
+  font-size: 16.5px;
+  font-variant-numeric: lining-nums tabular-nums;
+  padding-top: 2px;
+}
+
 .what {
   display: block;
-  font-size: 19.5px;
+  font-size: 19px;
   color: var(--ink);
 }
 
@@ -441,23 +466,12 @@ html[data-theme="dark"] .icon-moon {
   display: block;
   color: var(--muted);
   font-size: 16.5px;
-  margin-top: 2px;
-}
-
-.when {
-  display: inline-block;
-  color: var(--muted);
-  font-size: 15.5px;
-  font-style: italic;
-  font-variant-numeric: lining-nums tabular-nums;
-  margin-top: 1px;
 }
 
 .notes {
   list-style: none;
-  margin: 7px auto 0;
+  margin: 6px 0 0;
   padding: 0;
-  max-width: 600px;
 }
 
 .notes li {
@@ -467,10 +481,16 @@ html[data-theme="dark"] .icon-moon {
   line-height: 1.5;
 }
 
+.notes li::before {
+  content: "·";
+  color: var(--link);
+  font-weight: 700;
+  margin-right: 8px;
+}
+
 /* Papers & Projects entries */
 .entry {
-  max-width: 640px;
-  margin: 0 auto 22px;
+  margin: 0 0 22px;
   padding-bottom: 22px;
   border-bottom: 1px solid var(--rule-soft);
 }
@@ -510,22 +530,20 @@ html[data-theme="dark"] .icon-moon {
 }
 
 .entry-links {
-  margin-top: 8px;
+  margin-top: 7px;
   display: flex;
   flex-wrap: wrap;
-  justify-content: center;
   gap: 6px 16px;
   font-size: 16px;
 }
 
 .code-links {
   list-style: none;
-  margin: 0 auto;
+  margin: 0;
   padding: 0;
   display: flex;
   flex-wrap: wrap;
-  justify-content: center;
-  gap: 12px 26px;
+  gap: 10px 26px;
   font-size: 17px;
 }
 
@@ -535,15 +553,37 @@ html[data-theme="dark"] .icon-moon {
   gap: 7px;
 }
 
+.section-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px 16px;
+  margin-bottom: 18px;
+}
+
+.section-heading h2 {
+  margin-bottom: 0;
+}
+
+.index-link {
+  font-size: 16.5px;
+  text-decoration: none;
+}
+
+.index-link:hover {
+  text-decoration: underline;
+}
+
 /* ==========================================================================
-   8. Centered Footer
+   8. Footer
    ========================================================================== */
 .site-footer {
   display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 8px;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px 22px;
   border-top: 1px solid var(--rule);
   padding-top: 20px;
   margin-top: 24px;
@@ -554,7 +594,6 @@ html[data-theme="dark"] .icon-moon {
 .footer-links {
   display: flex;
   flex-wrap: wrap;
-  justify-content: center;
   gap: 6px 20px;
 }
 
@@ -569,28 +608,45 @@ html[data-theme="dark"] .icon-moon {
 /* ==========================================================================
    9. Responsive & Print
    ========================================================================== */
-@media (max-width: 640px) {
+@media (max-width: 960px) {
+  .page {
+    width: calc(100% - 48px);
+    max-width: var(--text-width);
+    margin: 0 auto;
+    padding: 30px 0 26px;
+  }
+
+  .page-grid {
+    grid-template-columns: 1fr;
+    row-gap: 28px;
+  }
+
+  .intro {
+    padding: 40px 0 30px;
+  }
+
+  .intro .sidebar {
+    padding-top: 0;
+  }
+
+  .sidebar ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 20px;
+  }
+
+  .sidebar li {
+    margin: 0;
+  }
+}
+
+@media (max-width: 620px) {
   :root {
     --body-size: 18px;
   }
 
   .page {
-    width: calc(100% - 32px);
-    padding: 26px 0 24px;
-  }
-
-  .site-header {
-    grid-template-columns: 1fr;
-    justify-items: center;
-    gap: 10px;
-  }
-
-  .header-spacer {
-    display: none;
-  }
-
-  .theme-toggle {
-    justify-self: center;
+    width: calc(100% - 36px);
   }
 
   h2 {
@@ -599,6 +655,11 @@ html[data-theme="dark"] .icon-moon {
 
   .biography > p.lead {
     font-size: 19.5px;
+  }
+
+  .rows > li {
+    grid-template-columns: 1fr;
+    gap: 2px;
   }
 }
 
